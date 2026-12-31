@@ -1,0 +1,435 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "cloud_6vdy",
+      "name": "云┃6v电影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/engine.py",
+      "ext": "6vdy",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_hongguo",
+      "name": "云┃红果短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/engine.py",
+      "ext": "hongguo",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_cupfox",
+      "name": "云┃茶杯狐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/engine.py",
+      "ext": "cupfox",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_keke",
+      "name": "云┃可可影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/engine.py",
+      "ext": "keke",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_001",
+      "name": "云┃YYJC影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_001.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_002",
+      "name": "云┃vip影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_002.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_003",
+      "name": "云┃两个BT影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_003.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_004",
+      "name": "云┃八戒影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_004.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_005",
+      "name": "云┃六六大片网",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_005.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_006",
+      "name": "云┃剧踪影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_006.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_007",
+      "name": "云┃努努影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_007.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_008",
+      "name": "云┃午夜影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_008.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_009",
+      "name": "云┃四虎影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_009.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_010",
+      "name": "云┃央视节目",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_010.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_011",
+      "name": "云┃小蜜蜂影院",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_011.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_012",
+      "name": "云┃影视大集合",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_012.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_013",
+      "name": "云┃独播库",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_013.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_014",
+      "name": "云┃看客影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_014.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_015",
+      "name": "云┃看戏影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_015.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_016",
+      "name": "云┃看看记",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_016.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_017",
+      "name": "云┃移动4k网盘",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_017.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_018",
+      "name": "云┃耐看点播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_018.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_019",
+      "name": "云┃飞快影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_019.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_020",
+      "name": "云┃一起看",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_020.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_022",
+      "name": "云┃云播TV",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_022.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_023",
+      "name": "云┃多聚",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_023.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_024",
+      "name": "云┃影视大全",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_024.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_025",
+      "name": "云┃毒舌电影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_025.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_026",
+      "name": "云┃洛雪TV",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_026.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_027",
+      "name": "云┃番茄酱",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_027.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_028",
+      "name": "云┃看剧么",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_028.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_029",
+      "name": "云┃皮狗DJ站",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_029.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_030",
+      "name": "云┃AnyShort",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_030.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_031",
+      "name": "云┃樱花漫剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_031.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_032",
+      "name": "云┃4K影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_032.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_033",
+      "name": "云┃ZIP0",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_033.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_034",
+      "name": "云┃搜剧AI",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_034.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_035",
+      "name": "云┃TVB云播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_035.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_036",
+      "name": "云┃农民影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_036.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_037",
+      "name": "云┃骚火影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_037.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "py_src_038",
+      "name": "云┃咖啡体育",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/mm/main/sources/src_038.py",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "极速解析",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    },
+    {
+      "name": "备用解析",
+      "type": 0,
+      "url": "https://jiexi.789jiexi.com/?url="
+    }
+  ],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": [
+    {
+      "name": "直播2",
+      "type": "0",
+      "pass": true,
+      "url": "https://raw.giteeusercontent.com/kent110/tv/raw/master/%E4%B8%8A%E6%B5%B7%E7%94%B5%E4%BF%A1.txt"
+    },
+    {
+      "name": "直播3",
+      "type": "0",
+      "pass": true,
+      "url": "https://16268.kstore.space/ylyq.txt"
+    },
+    {
+      "name": "直播4",
+      "type": "0",
+      "pass": true,
+      "url": "http://xiang.hyperphp.com/quan.txt"
+    },
+    {
+      "name": "直播5",
+      "type": "0",
+      "pass": true,
+      "url": "https://live.zbds.top/tv/iptv4.txt"
+    },
+    {
+      "name": "直播6",
+      "type": "0",
+      "pass": true,
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt"
+    }
+  ]
+}
