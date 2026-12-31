@@ -1,0 +1,59 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "cloud_6vdy",
+      "name": "云┃6v电影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-config/main/engine.py",
+      "ext": "6vdy",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_hongguo",
+      "name": "云┃红果短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-config/main/engine.py",
+      "ext": "hongguo",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_cupfox",
+      "name": "云┃茶杯狐",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-config/main/engine.py",
+      "ext": "cupfox",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cloud_keke",
+      "name": "云┃可可影视",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/mxlwan21/my-config/main/engine.py",
+      "ext": "keke",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ]
+}

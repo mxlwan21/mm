@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "sites": [
+    {"key": "6vdy", "name": "6v电影", "host": "https://www.6vdy.org", "adapter": "adapters/6vdy.py", "enabled": true},
+    {"key": "hongguo", "name": "红果短剧", "host": "https://hongguoduanju.com", "adapter": "adapters/hongguo.py", "enabled": true},
+    {"key": "cupfox", "name": "茶杯狐", "host": "https://www.cupfox.in", "adapter": "adapters/cupfox.py", "enabled": true},
+    {"key": "keke", "name": "可可影视", "host": "https://www.keke1.app", "adapter": "adapters/keke.py", "enabled": true}
+  ]
+}
